@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Aplikasi Angsuran IMS</title>
+</head>
+
+<body>
+
+  <section class="w-screen h-screen flex justify-center">
+    <div class="xl:w-[450px] w-screen h-full flex flex-col items-center justify-start bg-gray-200/50 px-3">
+      <h1 class="my-[20px] p-[5px] rounded-md bg-indigo-400 text-white font-semibold w-fit h-fit text-xl">
+        Aplikasi
+        Hitung Angsuran
+      </h1>
+
+      <div class="w-full px-3 mt-6 flex flex-col">
+
+        <!-- Nama Debitur -->
+        <div class="my-[10px]">
+          <label for="name" class="block text-md/6 font-bold text-gray-900">Nama Debitur</label>
+          <div class="mt-2">
+            <input id="name" type="text" name="name" autocomplete="off"
+              class="peer block w-full rounded-md bg-white px-3 py-1.5 text-md text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-md/6"
+              required />
+            <p class="text-sm font-normal mt-[2px]">Contoh : Ujang</p>
+          </div>
+        </div>
+
+        <!-- Merk Mobil -->
+        <div class="my-[10px]">
+          <label for="merek" class="block text-md/6 font-bold text-gray-900">Merek Mobil</label>
+          <div class="mt-2">
+            <input id="merek" type="text" name="merek" autocomplete="off"
+              class="peer block w-full rounded-md bg-white px-3 py-1.5 text-md text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-md/6"
+              required />
+            <p class="text-sm font-normal mt-[2px]">Contoh : Avanza</p>
+          </div>
+        </div>
+
+        <!-- Harga OTR -->
+        <div class="my-[10px]">
+          <label for="harga_otr" class="block text-md/6 font-bold text-gray-900">Harga OTR</label>
+          <div class="mt-2">
+            <input id="harga_otr" type="text" inputmode="numeric" name="harga_otr" autocomplete="off"
+              class="peer block w-full rounded-md bg-white px-3 py-1.5 text-md text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-md/6"
+              required />
+            <p class="text-sm font-normal mt-[2px]">Ketik nominal harga mobil</p>
+          </div>
+        </div>
+
+        <!-- Harga DP -->
+        <div class="my-[10px]">
+          <label for="harga_dp" class="block text-md/6 font-bold text-gray-900">Nominal DP (%)</label>
+          <div class="mt-2">
+            <input id="harga_dp" type="text" inputmode="numeric" name="harga_dp" autocomplete="off"
+              class="peer block w-full rounded-md bg-white px-3 py-1.5 text-md text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-md/6"
+              required />
+            <p class="text-sm font-normal mt-[2px]">Ketik nominal % DP Debitur</p>
+          </div>
+        </div>
+
+        <!-- Jangka Waktu -->
+        <div class="my-[10px]">
+          <label for="jangka" class="block text-md/6 font-bold text-gray-900">Jangka Waktu (Bulan)</label>
+          <div class="mt-2">
+            <input id="jangka" type="number" name="jangka" autocomplete="off"
+              class="peer block w-full rounded-md bg-white px-3 py-1.5 text-md text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-md/6"
+              required />
+            <p class="text-sm font-normal mt-[2px]">Ketik jangka waktu angsuran</p>
+          </div>
+        </div>
+
+        <button id="btn-hitung" type="button"
+          class="p-[5px] px-[10px] rounded-full bg-indigo-300 mt-[20px] text-lg font-bold text-white active:bg-indigo-500 hover:bg-indigo-500 active:translate-y-[5px] duration-100 cursor-pointer">Hitung
+          Angsuran</button>
+      </div>
+
+      <!-- Hasil -->
+      <div id="hasilHitung" class="w-full bg-indigo-200 my-[50px] flex-col items-center py-3 rounded-lg hidden">
+        <h1 class="text-xl font-semibold ">Angsuran Per Bulan Sebesar : </h1>
+        <p class="text-lg font-bold mt-3">Rp. 100000</p>
+      </div>
+
+
+    </div>
+
+
+
+  </section>
+  <script src="./script.js"></script>
+</body>
+
+</html>
